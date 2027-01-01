@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopKart - Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">Shop<span>Kart</span></a>
+    <form class="search" action="index.html">
+      <input type="search" placeholder="Search products" aria-label="Search products">
+      <button type="submit" aria-label="Search">🔍</button>
+    </form>
+    <div class="header-links">
+      <a href="login.html">👤 Sign In</a>
+      <a href="cart.html">🛒 Cart (2)</a>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="#headphones">Electronics</a>
+    <a href="#shoes">Fashion</a>
+    <a href="#lamp">Home &amp; Kitchen</a>
+    <a href="#books">Books</a>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <h1>New Year Sale</h1>
+      <p>Up to 60% off on electronics, fashion and more.</p>
+      <a href="#products" class="btn">Shop Now</a>
+    </section>
+
+    <h2 id="products">Featured Products</h2>
+    <section class="grid">
+      <article class="card" id="headphones">
+        <div class="pic">🎧</div>
+        <h3><a href="product.html">Wireless Headphones</a></h3>
+        <p class="rating">★★★★☆ <span>(1,240)</span></p>
+        <p class="price">₹1,999 <del>₹3,999</del></p>
+        <a href="product.html" class="btn">View Details</a>
+      </article>
+
+      <article class="card" id="watch">
+        <div class="pic">⌚</div>
+        <h3>Smart Watch</h3>
+        <p class="rating">★★★★☆ <span>(860)</span></p>
+        <p class="price">₹2,499 <del>₹4,999</del></p>
+        <a href="cart.html" class="btn">Add to Cart</a>
+      </article>
+
+      <article class="card" id="shoes">
+        <div class="pic">👟</div>
+        <h3>Running Shoes</h3>
+        <p class="rating">★★★★★ <span>(2,310)</span></p>
+        <p class="price">₹1,499 <del>₹2,799</del></p>
+        <a href="cart.html" class="btn">Add to Cart</a>
+      </article>
+
+      <article class="card" id="backpack">
+        <div class="pic">🎒</div>
+        <h3>Laptop Backpack</h3>
+        <p class="rating">★★★★☆ <span>(540)</span></p>
+        <p class="price">₹899 <del>₹1,599</del></p>
+        <a href="cart.html" class="btn">Add to Cart</a>
+      </article>
+
+      <article class="card" id="lamp">
+        <div class="pic">💡</div>
+        <h3>LED Desk Lamp</h3>
+        <p class="rating">★★★★☆ <span>(390)</span></p>
+        <p class="price">₹699 <del>₹1,199</del></p>
+        <a href="cart.html" class="btn">Add to Cart</a>
+      </article>
+
+      <article class="card" id="books">
+        <div class="pic">📚</div>
+        <h3>Bestseller Book Set</h3>
+        <p class="rating">★★★★★ <span>(1,780)</span></p>
+        <p class="price">₹599 <del>₹999</del></p>
+        <a href="cart.html" class="btn">Add to Cart</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2027 ShopKart. Student web design project.</p>
+  </footer>
+</body>
+</html>
